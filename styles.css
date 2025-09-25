@@ -1,0 +1,99 @@
+/* Navbar */
+.navbar {
+  background: #fff !important;
+}
+.menu-box {
+  background: #fff;
+  border: 1px solid #eee;
+}
+.menu-box .nav-link {
+  color: #555;
+  margin: 0 10px;
+  font-weight: 500;
+}
+.menu-box .nav-link:hover {
+  color: #2ad297;
+}
+.menu-box .btn {
+  font-weight: 600;
+  padding: 6px 16px;
+}
+
+/* Hero */
+.hero {
+  background: #fff;
+  min-height: 90vh;
+}
+.hero h1 {
+  font-size: 2.5rem;
+}
+.rol-disenador {
+  color:#ffa305; /* Azul corporativo */
+  font-weight: 700;
+}
+section {
+  scroll-margin-top: 100px; /* espacio extra para anclajes */
+}
+/* About */
+.gallery-img {
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.gallery-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 18px rgba(177, 51, 51, 0.2);
+}
+
+/* Work Experience */
+.work {
+  background: #f8f9fa; /* gris claro */
+}
+.work h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+.work ul li h5 {
+  font-size: 1.2rem;
+}
+.work .ratio {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* Projects */
+.projects .card {
+  border: none;
+  border-radius: 16px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.projects .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+.projects .icon {
+  font-size: 2.5rem;
+}
+.form-control:focus {
+  border-color: #2ad297;        /* verde personalizado */
+  box-shadow: 0 0 0 0.2rem rgba(42, 210, 151, 0.25); /* resplandor suave */}
+
+/* Contact */
+.footer {
+  background: #111111;
+}
+.text-secondary {
+  color: #eee;
+}
+.footer .btn {
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.footer .btn:hover {
+  background: #2ad297;
+  border-color: #2ad297;
+  color: #fff;
+}
